@@ -24,7 +24,7 @@
 		"@mantine/tiptap": "^7.10.1",
 		"@mantinex/dev-icons": "^1.0.2",
 		"@tabler/icons-react": "^3.5.0",
-		"@tiptap/extension-link": "^2.4.0",
+		"@tiptap/extension-link": "^2.10.4",
 		"@tiptap/react": "^2.4.0",
 		"@tiptap/starter-kit": "^2.4.0",
 		"dayjs": "^1.11.11",
